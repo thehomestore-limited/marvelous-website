@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvelous | Online English & Academic Support</title>
+  <meta name="description" content="Marvelous provides online English, public speaking, and exam preparation for international students from Kindergarten to Grade 12." />
+  <style>
+    :root {
+      --primary: #2b6cb0;
+      --secondary: #38a169;
+      --light: #f7fafc;
+      --dark: #1a202c;
+      --accent: #f6ad55;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--dark);
+      background: var(--light);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    header p { max-width: 700px; margin: auto; }
+
+    nav {
+      background: white;
+      padding: 0.75rem 1rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: var(--primary);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    }
+
+    .card h3 { margin-top: 0; color: var(--secondary); }
+
+    .highlight {
+      background: var(--accent);
+      color: var(--dark);
+      padding: 1rem;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .pricing span { font-weight: bold; color: var(--primary); }
+
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    form label { display: block; margin-top: 1rem; font-weight: 600; }
+    form input, form textarea, form select {
+      width: 100%;
+      padding: 0.75rem;
+      margin-top: 0.4rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+    }
+
+    form button {
+      margin-top: 1.5rem;
+      width: 100%;
+      padding: 0.9rem;
+      background: var(--primary);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+
+    .blog-note {
+      background: #edf2f7;
+      padding: 1.5rem;
+      border-radius: 10px;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+<header id="home">
+  <h1>Marvelous</h1>
+  <p>Online English, Public Speaking & Academic Support for International Students (Kindergarten – Grade 12)</p>
+  <p><strong>Free Trial Lesson Available</strong></p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#pricing">Pricing</a>
+  <a href="#blog">Blog</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Marvelous</h2>
+  <div class="card">
+    <p>
+      Marvelous is an online teaching service based in Southern Africa, serving students from all over the world.
+      We specialize in English as a Second Language (ESL), public speaking, exam preparation, and academic support
+      for learners from Kindergarten to Grade 12.
+    </p>
+    <p>
+      Our mission is simple: to help students gain confidence, improve academic performance, and communicate
+      effectively in English through personalized, supportive online lessons.
+    </p>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>One-on-One Lessons</h3>
+      <p>Personalized English and academic support tailored to your child’s level and learning goals.</p>
+    </div>
+    <div class="card">
+      <h3>Group Classes</h3>
+      <p>Small group sessions that encourage interaction, confidence, and collaborative learning.</p>
+    </div>
+    <div class="card">
+      <h3>Exam Preparation</h3>
+      <p>Focused preparation for GCSE / IGCSE and American curriculum exams.</p>
+    </div>
+    <div class="card">
+      <h3>Public Speaking</h3>
+      <p>Helping students develop confidence, clarity, and strong communication skills.</p>
+    </div>
+  </div>
+
+  <div class="highlight" style="margin-top:2rem;">
+    Free Trial & Diagnostic Lesson Available for New Students
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="grid pricing">
+    <div class="card">
+      <p><span>$8.00</span> per lesson</p>
+      <p>1 lesson per week (monthly package)</p>
+    </div>
+    <div class="card">
+      <p><span>$7.50</span> per lesson</p>
+      <p>2 lessons per week</p>
+    </div>
+    <div class="card">
+      <p><span>$7.00</span> per lesson</p>
+      <p>3 lessons per week</p>
+    </div>
+    <div class="card">
+      <p><span>$6.50</span> per lesson</p>
+      <p>4 or more lessons per week</p>
+    </div>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>Blog & Resources</h2>
+  <div class="blog-note">
+    <p>
+      This section is reserved for articles, tips, and updates from Marvelous.
+      You can later add blog posts by duplicating a simple HTML block or creating
+      new pages linked from here.
+    </p>
+    <p>
+      Suggested topics include:
+      <ul>
+        <li>How parents can support ESL learners at home</li>
+        <li>Exam preparation strategies</li>
+        <li>Public speaking tips for children</li>
+      </ul>
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Register for a Free Trial</h2>
+  <form>
+    <label>Parent / Student Name</label>
+    <input type="text" placeholder="Full name" required />
+
+    <label>Email Address</label>
+    <input type="email" placeholder="example@email.com" required />
+
+    <label>WhatsApp Number</label>
+    <input type="tel" placeholder="Country code + number" />
+
+    <label>Student Grade / Age</label>
+    <input type="text" placeholder="e.g. Grade 5 or Age 10" />
+
+    <label>Service Interested In</label>
+    <select>
+      <option>English (ESL)</option>
+      <option>Exam Preparation</option>
+      <option>Public Speaking</option>
+      <option>Academic Support</option>
+    </select>
+
+    <label>Message</label>
+    <textarea rows="4" placeholder="Tell us more about your needs..."></textarea>
+
+    <button type="submit">Request Contact</button>
+
+    <p style="margin-top:1rem;font-size:0.9rem;text-align:center;">
+      Urgent? Contact us directly via WhatsApp or email after submitting this form.
+    </p>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 Marvelous. All rights reserved.</p>
+  <p>Online Teaching | International Students | Southern Africa</p>
+</footer>
+
+</body>
+</html>
